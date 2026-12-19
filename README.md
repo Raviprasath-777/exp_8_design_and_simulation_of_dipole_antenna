@@ -47,19 +47,7 @@ The radius of the dipole conductor is generally chosen such that L/d (length-to-
 
 The antenna is usually fed at the centre gap using a **lumped port** or a **wave port**, and its performance is evaluated using the reflection coefficient (S11), VSWR, gain, directivity and 3-D radiation pattern obtained from the simulation.
 
----
 
-## Design Specifications
-
-| Parameter | Value |
-|---|---|
-| Operating frequency (f) | ______ GHz |
-| Wavelength, λ = c/f | ______ mm |
-| Dipole length, L = λ/2 | ______ mm |
-| Arm length, L/2 | ______ mm |
-| Conductor radius | ______ mm |
-| Feed gap | ______ mm |
-| Substrate / boundary | Radiation box (λ/4 air-buffer on all sides) |
 
 ---
 
@@ -91,7 +79,8 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Observations
 
-*(Include your own table / plots relevant to the experiment.)*
+<img width="1599" height="1200" alt="image" src="https://github.com/user-attachments/assets/b5584d0b-eb0a-4bcc-8b11-880670dc0f7a" />
+
 
 
 ### Graphs
@@ -115,14 +104,17 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Result
  
-Resonant Frequency = GHz  
+Resonant Frequency = 1GHz  
 
-Return loss = dB
+Return loss = -25dB
 
-VSWR = 
+VSWR = 1.12
 
-Gain = 
+Gain = 2.25
 
 ## Conclusion
 
-A half-wave dipole antenna was designed and simulated at ______ GHz using Ansys HFSS.
+A half-wave dipole antenna was designed and simulated at 1 GHz using Ansys HFSS.
+
+<img width="1599" height="1200" alt="image" src="https://github.com/user-attachments/assets/f6c81940-7057-4fa5-9054-e5f45e63b7f4" />
+
