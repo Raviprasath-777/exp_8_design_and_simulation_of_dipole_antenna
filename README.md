@@ -79,6 +79,10 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Observations
 
+
+<img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/aadba041-247c-46ba-9376-c939866f5a20" />
+
+
 <img width="1599" height="1200" alt="image" src="https://github.com/user-attachments/assets/b5584d0b-eb0a-4bcc-8b11-880670dc0f7a" />
 
 
